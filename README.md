@@ -8,7 +8,7 @@
 
 | Level | Focus | Status |
 |-------|-------|--------|
-| [1. Foundations](01-foundations/README.md) | Math, Python, classical image processing | 📝 Roadmap only |
+| [1. Foundations](01-foundations/README.md) | Math, Python, classical image processing | ✅ Implemented |
 | [2. ML/DL Fundamentals](02-ml-dl-fundamentals/README.md) | Classical ML, neural networks, frameworks | 📝 Roadmap only |
 | [3. Deep Learning for CV](03-deep-learning-cv/README.md) | CNNs, detection, segmentation | ✅ 7 projects implemented |
 | [4. Advanced CV](04-advanced-cv/README.md) | Transformers, generative models, 3D, multimodal | 📝 Roadmap only |
