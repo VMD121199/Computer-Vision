@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+matplotlib
+tqdm
+opencv-python
+Pillow
+
+# Deep learning
+tensorflow
+ultralytics
+
+# Object detection helpers
+mtcnn
+
+# Classical ML
+scikit-learn
+
+# Notebooks
+jupyter
+nbformat
