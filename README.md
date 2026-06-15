@@ -16,6 +16,15 @@
 
 ---
 
+## ✅ Foundations Implemented (Level 1)
+
+| Track | Notebook |
+|-------|---------|
+| Mathematic Foundations | [math-numpy](01-foundations/01_math_numpy_fundamentals.ipynb) |
+| OpenCV | [opencv-python](01-foundations/02_opencv_image_processing.ipynb) |
+| Feature Extraction | [feature-extraction-segmentation](01-foundations/03_feature_extraction_segmentation.ipynb) |
+---
+
 ## ✅ Implemented Projects (Level 3)
 
 | Track | Project | Architecture(s) |
